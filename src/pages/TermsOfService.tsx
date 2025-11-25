@@ -214,6 +214,9 @@ const TermsOfService = () => {
           <p className="text-sm text-muted-foreground">
             These Terms of Service ensure fair use and protect both users and our service.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

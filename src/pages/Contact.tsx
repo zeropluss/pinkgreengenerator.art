@@ -215,6 +215,9 @@ const Contact = () => {
               <Link to="/privacy-policy">Privacy Policy</Link>
             </Button>
           </div>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

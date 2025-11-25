@@ -207,6 +207,9 @@ const PrivacyPolicy = () => {
           <p className="text-sm text-muted-foreground">
             This Privacy Policy helps ensure transparency in our data practices while maintaining your privacy.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

@@ -121,6 +121,9 @@ const About = () => {
           <p className="text-sm text-muted-foreground">
             Pink Green Generator - Creating beautiful duotone effects since 2025
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>
